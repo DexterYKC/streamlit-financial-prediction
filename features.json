@@ -1,0 +1,1 @@
+{"num": ["age_of_respondent", "household_size"], "cat": ["country", "location_type", "cellphone_access", "gender_of_respondent", "education_level", "job_type", "marital_status"]}
